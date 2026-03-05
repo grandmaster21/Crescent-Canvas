@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crescent Canvas</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Playfair+Display:wght@400;700&family=Courier+New&family=Atma:wght@400;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<h1>Crescent Canvas</h1>
+<p>Create your own Eid Mubarak card</p>
+</header>
+<br>
+<div class="editor">
+
+<div class="controls">
+
+<h3>Select Template</h3>
+<div class="template-grid">
+<img src="assets/template1.png" class="template active" data-template="template1">
+<img src="assets/template2.png" class="template" data-template="template2">
+<img src="assets/template3.png" class="template" data-template="template3">
+<img src="assets/template4.png" class="template" data-template="template4">
+</div>
+
+<label>Choose Font</label>
+<select id="fontSelect">
+    <option value="Roboto">Roboto (Classic)</option>
+    <option value="'Playfair Display', serif">Playfair Display (Elegant)</option>
+    <option value="Courier New">Courier New (Monospace)</option>
+    <option value="Atma, sans-serif">Atma (Bangla)</option>
+    <option value="'Dancing Script', cursive">Dancing Script (Cursive)</option>
+    <option value="Nikosh">Nikosh (Bangla Unicode)</option>
+</select>
+
+
+<label>Message</label>
+<input id="messageInput" placeholder="Eid Mubarak!">
+<button id="generateBtn">Generate Message</button>
+
+<label>Sender Name</label>
+<input id="senderInput" placeholder="From Razin">
+
+<button id="downloadBtn">Download Card</button>
+
+</div>
+
+<div class="preview">
+<canvas id="cardCanvas" width="1080" height="1080"></canvas>
+</div>
+
+</div>
+
+<footer>
+<p>Made with love 🌙 by gmrazinshale</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
